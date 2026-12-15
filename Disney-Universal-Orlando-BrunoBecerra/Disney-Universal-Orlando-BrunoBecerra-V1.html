@@ -902,6 +902,7 @@
   <div class="nav-inner">
     <button class="nav-btn active" onclick="show('itinerario', this)">Itinerario</button>
     <button class="nav-btn" onclick="show('costos', this)">Costos</button>
+    <button class="nav-btn" onclick="show('extras', this)">Cargos adicionales</button>
     <button class="nav-btn" onclick="show('tips', this)">Tips</button>
     <button class="nav-btn" onclick="show('tyc', this)">T&amp;C</button>
   </div>
@@ -1227,7 +1228,26 @@
       <div class="tv">$46,163.68 MXN</div>
     </div>
     </div>
-    <div class="costs-group" style="margin-top:20px;border-color:var(--gray-600)">
+    <div class="costs-group" style="margin-top:20px">
+      <div class="costs-group-title" style="background:var(--gray-600)">No incluye</div>
+      <div class="cost-row"><div class="cost-name">Vuelos redondos a Orlando</div><div class="cost-pp">Por cotizar</div></div>
+      <div class="cost-row"><div class="cost-name">Lightning Lane (Disney)<span class="cost-note">Opcional, para saltar filas</span></div><div class="cost-pp">Aparte</div></div>
+      <div class="cost-row"><div class="cost-name">Express Pass (Universal)<span class="cost-note">Opcional · ver pestaña Cargos adicionales</span></div><div class="cost-pp">Opcional</div></div>
+      <div class="cost-row"><div class="cost-name">Traslados aeropuerto – hotel y hotel – Universal<span class="cost-note">Uber / Lyft o Mears Connect</span></div><div class="cost-pp">Aparte</div></div>
+      <div class="cost-row"><div class="cost-name">Alimentos<span class="cost-note">En Opción 2 van incluidos solo dentro de Disney · en Universal y en la Opción 1 se pagan aparte</span></div><div class="cost-pp">Aparte</div></div>
+      <div class="cost-row"><div class="cost-name">Seguro de viaje</div><div class="cost-pp">Recomendado</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="extras" class="section">
+  <div class="section-header">
+    <div class="section-label">Opcionales</div>
+    <div class="section-title">Cargos<br>adicionales</div>
+    <p class="section-sub">Servicios opcionales que no están incluidos en los paquetes. Precios en pesos mexicanos para 2 personas, con su costo por persona.</p>
+  </div>
+  <div class="costs-wrap">
+    <div class="costs-group" style="border-color:var(--gray-600)">
       <div class="costs-group-title" style="background:var(--gray-600)">Opcional · Express Pass Universal</div>
       <div class="cost-row"><div class="cost-name">Express Pass · Universal Studios + Islands of Adventure<span class="cost-note">Filas rápidas en ambos parques · 2 personas · $4,853.00 MXN por persona</span></div><div class="cost-pp">+$9,706.00 MXN</div></div>
       <div class="cost-row"><div class="cost-name">Express Pass · Epic Universe<span class="cost-note">Filas rápidas · 2 personas · $4,750.00 MXN por persona</span></div><div class="cost-pp">+$9,500.00 MXN</div></div>
@@ -1237,15 +1257,6 @@
       <div class="costs-group-title" style="background:var(--gray-600)">Total con Express Pass</div>
       <div class="cost-row"><div class="cost-name">Opción 1 · Sin Dining Plan + Express Pass<span class="cost-note">2 personas: $97,219.14 MXN</span></div><div class="cost-pp">$48,609.57 MXN<span class="cost-note">por persona</span></div></div>
       <div class="cost-row"><div class="cost-name">Opción 2 · Con Dining Plan + Express Pass<span class="cost-note">2 personas: $111,533.36 MXN</span></div><div class="cost-pp">$55,766.68 MXN<span class="cost-note">por persona</span></div></div>
-    </div>
-    <div class="costs-group" style="margin-top:20px">
-      <div class="costs-group-title" style="background:var(--gray-600)">No incluye</div>
-      <div class="cost-row"><div class="cost-name">Vuelos redondos a Orlando</div><div class="cost-pp">Por cotizar</div></div>
-      <div class="cost-row"><div class="cost-name">Lightning Lane (Disney)<span class="cost-note">Opcional, para saltar filas</span></div><div class="cost-pp">Aparte</div></div>
-      <div class="cost-row"><div class="cost-name">Express Pass (Universal)<span class="cost-note">Opcional · ver costo arriba</span></div><div class="cost-pp">Opcional</div></div>
-      <div class="cost-row"><div class="cost-name">Traslados aeropuerto – hotel y hotel – Universal<span class="cost-note">Uber / Lyft o Mears Connect</span></div><div class="cost-pp">Aparte</div></div>
-      <div class="cost-row"><div class="cost-name">Alimentos<span class="cost-note">En Opción 2 van incluidos solo dentro de Disney · en Universal y en la Opción 1 se pagan aparte</span></div><div class="cost-pp">Aparte</div></div>
-      <div class="cost-row"><div class="cost-name">Seguro de viaje</div><div class="cost-pp">Recomendado</div></div>
     </div>
   </div>
 </section>
@@ -1263,7 +1274,7 @@
     </div>
     <div class="info-block">
       <div class="info-block-title"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--red-violet)" stroke-width="2.2"><path d="M2 18c3 0 4-12 7-12s3 8 6 8 3-6 7-6M2 21h20M6 21v-6M12 21v-7M18 21v-9"/></svg></div><span>Filas y pases rápidos</span></div>
-      <ul class="info-list"><li>Llegar antes de la apertura: la primera hora es cuando las filas son más cortas</li><li>Disney: Lightning Lane · Universal: Express Pass · ambos con costo adicional (el Express Pass viene cotizado como opcional en Costos)</li><li>Fila de Single Rider: si no les importa ir separados en el juego, ahorra mucho tiempo</li><li>Epic Universe es el parque con más demanda: ir desde la apertura</li></ul>
+      <ul class="info-list"><li>Llegar antes de la apertura: la primera hora es cuando las filas son más cortas</li><li>Disney: Lightning Lane · Universal: Express Pass · ambos con costo adicional (el Express Pass viene cotizado en Cargos adicionales)</li><li>Fila de Single Rider: si no les importa ir separados en el juego, ahorra mucho tiempo</li><li>Epic Universe es el parque con más demanda: ir desde la apertura</li></ul>
     </div>
     <div class="info-block">
       <div class="info-block-title"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--red-violet)" stroke-width="2.2"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l-2 -4M15 21l2-4"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg></div><span>Park-to-Park en Universal</span></div>
